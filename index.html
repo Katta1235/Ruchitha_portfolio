@@ -1,48 +1,246 @@
-<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sai Ruchitha Katta | Neon Portfolio</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Ruchitha – Java Full Stack Developer</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
-<nav class="navbar navbar-expand-lg fixed-top"><div class="container">
-<a class="navbar-brand" href="#home"><b>R</b> RUCHITHA<span>.DEV</span></a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto gap-lg-4">
-<li><a class="nav-link" href="#about">ABOUT</a></li><li><a class="nav-link" href="#skills">SKILLS</a></li><li><a class="nav-link" href="#projects">PROJECTS</a></li><li><a class="nav-link" href="#education">EDUCATION</a></li><li><a class="nav-link cta" href="#contact">LET'S CONNECT ↗</a></li>
-</ul></div></div></nav>
-<main>
-<section id="home" class="hero section"><div class="container position-relative"><div class="row align-items-center gy-5">
-<div class="col-lg-7"><div class="terminal"><i></i> SYSTEM ONLINE <span>/</span> PORTFOLIO V1.0</div>
-<p class="eyebrow mt-4">HELLO WORLD, I'M</p><h1>Sai Ruchitha<br><em>Katta<span></span></em></h1>
-<div class="role">&lt;ASPIRING JAVA FULL STACK DEVELOPER /&gt;</div>
-<p class="copy">I build, explore and learn at the intersection of technology and creativity. Passionate about software development, web experiences and solving real-world problems.</p>
-<div class="d-flex flex-wrap gap-3 mt-4"><a class="btn neon-btn" href="#projects">EXPLORE PROJECTS ↗</a><a class="btn ghost-btn" href="#contact">CONTACT ME</a>
+<header class="nav">
+  <a href="#home" class="logo">Sai Ruchitha</a>
+  <input type="checkbox" id="menu-toggle" hidden>
+  <label for="menu-toggle" class="burger" aria-label="Menu"><span></span><span></span><span></span></label>
+  <nav class="links">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#journey">Journey</a>
+    <a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact-modal">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="hello">Hello, I'm</p>
+    <h1>Katta Sai Ruchitha</h1>
+    <h2>Java Full Stack Developer</h2>
+    <p class="lead">Motivated fresher skilled in Java, Spring Boot and MySQL, building clean, responsive web applications.</p>
+    <div class="btns">
+      <a class="btn primary" href="#resume-modal">View Resume</a>
+      <a class="btn ghost" href="#contact-modal">Contact Me</a>
+    </div>
+  </div>
+  <div class="photo-wrap">
+    <div class="photo">
+      <span class="mono">SR</span>
+      <img src="assets/photo.jpg" alt="Sai Ruchitha" onerror="this.style.display='none'">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section reveal">
+  <h3 class="title">About Me</h3>
+  <p class="about">Hi, I'm Sai Ruchitha, a Java Full Stack Developer with a B.Tech in Information Technology (7.4/10 CGPA). I enjoy turning ideas into clean, responsive web applications with Java, SQL, MySQL, HTML, CSS and JavaScript.</p>
+  <p class="about">Beyond web development, I like applying AI, IoT and CRM tools to real problems. My projects include a habit tracker, an AI interview system, a food-donation platform and an automatic fish feeder. I am also a Salesforce Agentforce Specialist and have won awards in a technical quiz and paper presentation.</p>
+  <p class="about">I am looking for an entry-level role where I can contribute to a team, learn from experienced developers and keep growing.</p>
+</section>
+
+<section id="skills" class="section alt reveal">
+  <h3 class="title">Skills</h3>
+  <div class="grid3">
+    <div class="card"><h4>Languages</h4><div class="chips"><span>Java</span><span>JavaScript</span><span>SQL</span><span>Python</span></div></div>
+    <div class="card"><h4>Frontend</h4><div class="chips"><span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>React.js (Basics)</span></div></div>
+    <div class="card"><h4>Database</h4><div class="chips"><span>MySQL</span><span>Oracle SQL</span></div></div>
+  </div>
+  <div class="chips soft"><span>Problem Solving</span><span>Team Collaboration</span><span>Quick Learner</span><span>Communication</span></div>
+</section>
+
+<section id="journey" class="section reveal">
+  <h3 class="title">My Journey</h3>
+  <div class="timeline">
+    <div class="item"><span class="dot"></span><div class="box"><b>October 2022 - April 2026</b><h4>B.Tech, Information Technology</h4><p>Malineni Lakshmaiah Women's Engineering College &middot; CGPA 7.4/10</p></div></div>
+    <div class="item"><span class="dot"></span><div class="box"><b>Training</b><h4>Java Full Stack Trainee</h4><p>Codegnan IT Solutions, Hyderabad</p></div></div>
+    <div class="item"><span class="dot"></span><div class="box"><b>Certification</b><h4>Salesforce Agentforce Specialist</h4><p>Certified Salesforce Agentforce specialist</p></div></div>
+  </div>
+</section>
+
+<section id="projects" class="section alt reveal">
+  <h3 class="title">Projects</h3>
+  <div class="grid2">
+    <article class="card proj"><span class="tag">Core Java &middot; OOP &middot; File I/O</span><h4>Daily Habit Tracker</h4><p>Console-based habit tracker to add habits, log daily completions and view progress summaries. Streak logic (current and longest) uses LocalDate and TreeSet to keep dates sorted and prevent duplicate check-ins.</p><a class="more" href="#proj1">View details &rarr;</a></article>
+    <article class="card proj"><span class="tag">NLP &middot; STT &middot; Sentiment Analysis</span><h4>AI-Based Interview Automation System</h4><p>Conducts dynamic interviews and auto-generates evaluation reports, improving hiring scalability with standardized candidate scoring for consistent, less biased evaluation.</p><a class="more" href="#proj2">View details &rarr;</a></article>
+    <article class="card proj"><span class="tag">Salesforce CRM</span><h4>Food Connect</h4><p>Salesforce CRM that connects food donors with communities in need, using Flows and custom objects to run a donor-to-recipient request workflow.</p><a class="more" href="#proj3">View details &rarr;</a></article>
+    <article class="card proj"><span class="tag">IoT &middot; AI</span><h4>Automated Fish Feeder System</h4><p>IoT-based feeder using sensors and AI to optimize feeding schedules and enable real-time monitoring, reducing manual effort in fish health and feeding management.</p><a class="more" href="#proj4">View details &rarr;</a></article>
+  </div>
+</section>
+
+<section id="achievements" class="section reveal">
+  <h3 class="title">Achievements</h3>
+  <div class="grid2">
+    <a class="card award" href="#ach1"><span class="medal">2nd</span><div><h4>Technical Quiz</h4><p>Second prize at Samskruti events.</p><span class="more2">Click to celebrate &#127881;</span></div></a>
+    <a class="card award" href="#ach2"><span class="medal">3rd</span><div><h4>Paper Presentation</h4><p>Third prize for "Impacts of AI on Society" at Samskruti events.</p><span class="more2">Click to celebrate &#127881;</span></div></a>
+  </div>
+</section>
+
+<div class="modal pm" id="proj1">
+  <a href="#projects" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box wide">
+    <a href="#projects" class="close" aria-label="Close">&times;</a>
+    <span class="tag">Core Java &middot; OOP &middot; File I/O</span>
+    <h3>Daily Habit Tracker</h3>
+    <p class="desc">A console-based application that helps users build consistent habits by tracking daily progress.</p>
+    <h5>Key features</h5>
+    <ul><li>Add new habits and log daily completions</li><li>View progress summaries for every habit</li><li>Streak logic for both current and longest streaks</li><li>Dates stored with LocalDate in a TreeSet, which keeps them sorted and blocks duplicate check-ins</li><li>Object-oriented design keeps the code modular, readable and easy to extend</li></ul>
+    <h5>Technologies used</h5>
+    <div class="chips"><span>Core Java</span><span>OOP</span><span>File I/O</span><span>LocalDate</span><span>TreeSet</span></div>
+    <h5>Impact</h5>
+    <p>Habit data is saved with file handling, so progress is kept between runs.</p>
+  </div>
 </div>
-<div class="social"><a href="mailto:saikatta486@gmail.com">EMAIL ↗</a><a href="https://www.linkedin.com/in/sai-ruchitha-katta-b87baa2a7/" target="_blank">LINKEDIN ↗</a><span>INDIA · OPEN TO OPPORTUNITIES</span></div></div>
-<div class="col-lg-5"><div class="portrait"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><img src="ruchi.jpeg" alt="Neon illustrated profile avatar"><div class="float f1">01 &nbsp; &lt;creative /&gt;</div><div class="float f2">02 &nbsp; problem_solver = true;</div><small>FIG. 01 — THE CREATOR</small></div></div>
-</div><div class="scroll">— &nbsp; SCROLL TO INITIALIZE</div></div></section>
-<section id="about" class="section"><div class="container"><div class="index">01 / ABOUT</div><div class="row gy-4"><div class="col-lg-5"><h2>Curiosity is my<br><em>superpower.</em></h2></div><div class="col-lg-7"><p class="lead">I'm an Information Technology graduate who loves learning how technology can turn ideas into useful experiences.</p><p class="copy">My foundation includes Python, Java, HTML, CSS and core computer science concepts such as Object-Oriented Programming, DBMS and Data Structures. I enjoy collaborating, exploring new technologies and continuously improving through hands-on projects.</p><div class="stats"><div><b>IT</b><small>EDUCATION</small></div><div><b>WEB</b><small>DEVELOPMENT</small></div><div><b>AI</b><small>EXPLORATION</small></div></div></div></div></div></section>
-<section id="skills" class="section panel"><div class="container"><div class="index">02 / TECH STACK</div><h2>Tools in my <em>toolbox.</em></h2><div class="row g-3 mt-4">
-<div class="col-6 col-md-3"><div class="skill"><small>01</small><b>5</b><h3>HTML5</h3><p>Web structure</p></div></div><div class="col-6 col-md-3"><div class="skill"><small>02</small><b>#</b><h3>CSS3</h3><p>Visual styling</p></div></div>
-<div class="col-6 col-md-3"><div class="skill"><small>03</small><b>B</b><h3>Bootstrap</h3><p>Responsive UI</p></div></div><div class="col-6 col-md-3"><div class="skill"><small>04</small><b>Py</b><h3>Python</h3><p>Programming</p></div></div>
-<div class="col-6 col-md-3"><div class="skill"><small>05</small><b>J</b><h3>Java</h3><p>Core concepts</p></div></div><div class="col-6 col-md-3"><div class="skill"><small>06</small><b>O</b><h3>OOP</h3><p>Object-oriented design</p></div></div>
-<div class="col-6 col-md-3"><div class="skill"><small>07</small><b>DB</b><h3>DBMS</h3><p>Database basics</p></div></div><div class="col-6 col-md-3"><div class="skill"><small>08</small><b>DS</b><h3>DSA</h3><p>Problem solving</p></div></div>
-</div></div></section>
-<section id="projects" class="section"><div class="container"><div class="index">03 / PROJECTS</div><h2>Things I've <em>worked on.</em></h2><div class="row g-4 mt-3">
-<div class="col-lg-6"><article class="project"><div class="art ai"><small>PROJECT_001 // JAVA</small><strong>HABIT<br>TRACKER<span>.</span></strong><label>JV</label></div><div class="inside"><small>CONSOLE APPLICATION</small><h3>Daily Habit Tracker</h3><p>Developed a console-based habit tracking application in Core Java that lets users add habits, log daily completions, and view progress summaries. Implemented streak logic (current and longest) using LocalDate and TreeSet, which keeps dates sorted and prevents duplicate check-ins.</p><div class="tags"><span>Core Java</span><span>OOP</span><span>File I/O</span></div></div></article></div>
-<div class="col-lg-6"><article class="project"><div class="art ai"><small>PROJECT_002 // AI</small><strong>INTERVIEW<br>AGENT<span>.</span></strong><label>AI</label></div><div class="inside"><small>INTELLIGENT AUTOMATION</small><h3>AI Interview Automation</h3><p>An intelligent interview workflow concept that generates role-based questions and evaluates responses using language and audio insights.</p><div class="tags"><span>LLM</span><span>NLP</span><span>RAG</span></div></div></article></div>
-<div class="col-lg-6"><article class="project"><div class="art food"><small>PROJECT_003 // CRM</small><strong>FOOD<br>CONNECT<span>.</span></strong><label>FC</label></div><div class="inside"><small>COMMUNITY IMPACT</small><h3>Food Connect</h3><p>A Salesforce application concept designed to reduce food waste by connecting food donors with people in need through NGOs.</p><div class="tags"><span>Salesforce</span><span>CRM</span><span>Automation</span></div></div></article></div>
-<div class="col-lg-6"><article class="project"><div class="art food"><small>PROJECT_004 // IOT</small><strong>FISH<br>FEEDER<span>.</span></strong><label>IoT</label></div><div class="inside"><small>IOT &amp; AI</small><h3>Automated Fish Feeder System</h3><p>Designed and developed an IoT-based automated fish feeder using sensors and AI to optimize feeding schedules and real-time monitoring. Improved efficiency and reduced manual effort by automating fish health and feeding management.</p><div class="tags"><span>IoT</span><span>AI</span><span>Sensors</span></div></div></article></div>
-</div></div></section>
-<section id="education" class="section panel"><div class="container"><div class="index">04 / EDUCATION</div><h2>My learning <em>timeline.</em></h2><div class="edu">
-<div><time>2022 — 2026</time><article><h3>B.Tech — Information Technology</h3><p>Malineni Lakshmaiah Women’s Engineering College, Guntur</p><small>CGPA: 7.4 / 10</small></article></div>
-<div><time>2020 — 2022</time><article><h3>Intermediate</h3><p>Narayana Junior College, Guntur</p><small>CGPA: 7.8 / 10</small></article></div>
-<div><time>2019 — 2020</time><article><h3>Secondary School</h3><p>LIVE IIT Olympiad School, Guntur</p><small>CGPA: 10 / 10</small></article></div>
-</div></div></section>
-<section id="contact" class="section"><div class="container"><div class="index">05 / CONTACT</div><div class="contact"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's build<br><em>something great.</em></h2><p class="copy">Open to entry-level opportunities, internships and collaborations. I'd love to hear from you.</p><a class="btn neon-btn mt-3" href="mailto:saikatta486@gmail.com">SAY HELLO ↗</a>
-</div><footer><b>RUCHITHA<span>.DEV</span></b><div><a href="mailto:saikatta486@gmail.com">EMAIL</a><a href="https://www.linkedin.com/in/sai-ruchitha-katta-b87baa2a7/" target="_blank">LINKEDIN ↗</a></div><small>© <span id="year"></span> SAI RUCHITHA KATTA</small></footer></div></section>
-</main>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navbar-nav a').forEach(a=>a.addEventListener('click',()=>{let n=document.querySelector('.navbar-collapse');if(n.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(n).hide()}));</script>
-</body></html>
+<div class="modal pm" id="proj2">
+  <a href="#projects" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box wide">
+    <a href="#projects" class="close" aria-label="Close">&times;</a>
+    <span class="tag">NLP &middot; STT &middot; Sentiment Analysis</span>
+    <h3>AI-Based Interview Automation System</h3>
+    <p class="desc">An AI-driven system that conducts dynamic interviews and automatically produces evaluation reports.</p>
+    <h5>Key features</h5>
+    <ul><li>Dynamic interview flow powered by NLP</li><li>Speech-to-Text (STT) to capture candidate answers</li><li>Sentiment analysis on responses</li><li>Auto-generated evaluation reports with standardized candidate scoring</li><li>NLP, speech-to-text and sentiment analysis combined into one workflow, from answers to final report</li></ul>
+    <h5>Technologies used</h5>
+    <div class="chips"><span>NLP</span><span>Speech-to-Text</span><span>Sentiment Analysis</span><span>AI</span></div>
+    <h5>Impact</h5>
+    <p>Improves hiring scalability and supports consistent, less biased evaluation by automating assessment.</p>
+  </div>
+</div>
+<div class="modal pm" id="proj3">
+  <a href="#projects" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box wide">
+    <a href="#projects" class="close" aria-label="Close">&times;</a>
+    <span class="tag">Salesforce CRM</span>
+    <h3>Food Connect</h3>
+    <p class="desc">A Salesforce-powered CRM application that connects food donors with communities in need to redistribute surplus food.</p>
+    <h5>Key features</h5>
+    <ul><li>Donor-to-recipient request workflow built with Salesforce Flows and custom objects</li><li>Salesforce objects and records track donors, surplus food and recipients in one place</li><li>Makes coordination between donors and recipients easier</li></ul>
+    <h5>Technologies used</h5>
+    <div class="chips"><span>Salesforce</span><span>CRM</span><span>Flows</span><span>Custom Objects</span></div>
+    <h5>Impact</h5>
+    <p>Supports reducing food waste by bridging the gap between donors and communities in need.</p>
+  </div>
+</div>
+<div class="modal pm" id="proj4">
+  <a href="#projects" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box wide">
+    <a href="#projects" class="close" aria-label="Close">&times;</a>
+    <span class="tag">IoT &middot; AI</span>
+    <h3>Automated Fish Feeder System</h3>
+    <p class="desc">An IoT-based feeder that automates fish feeding and monitoring using sensors and AI.</p>
+    <h5>Key features</h5>
+    <ul><li>Sensors collect data for monitoring</li><li>AI optimizes feeding schedules</li><li>Real-time monitoring of feeding and fish health</li><li>Sensor input combined with AI-based logic for timely, consistent feeding decisions</li></ul>
+    <h5>Technologies used</h5>
+    <div class="chips"><span>IoT</span><span>Sensors</span><span>AI</span></div>
+    <h5>Impact</h5>
+    <p>Improves efficiency and reduces manual effort in fish feeding and health management.</p>
+  </div>
+</div>
+
+<div class="modal" id="ach1">
+  <a href="#achievements" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box wide ach">
+    <a href="#achievements" class="close" aria-label="Close">&times;</a>
+    <div class="stage"><i class="cf c1"></i><i class="cf c2"></i><i class="cf c3"></i><i class="cf c4"></i><i class="cf c5"></i><i class="cf c6"></i><i class="cf c7"></i><i class="cf c8"></i><i class="cf c9"></i><i class="cf c10"></i><i class="cf c11"></i><i class="cf c12"></i>
+<svg viewBox="0 0 200 230" class="girl" aria-hidden="true">
+  <g class="spark"><path d="M30 40l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#7fd8c3"/><path d="M170 70l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#7fd8c3"/><path d="M160 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/></g>
+  <rect x="88" y="190" width="9" height="32" rx="4" fill="#f1c9a5"/><rect x="104" y="190" width="9" height="32" rx="4" fill="#f1c9a5"/>
+  <rect x="84" y="220" width="16" height="7" rx="3" fill="#0b4f5c"/><rect x="101" y="220" width="16" height="7" rx="3" fill="#0b4f5c"/>
+  <path d="M78 100 Q100 90 122 100 L132 195 L68 195 Z" fill="#12707f"/>
+  <path d="M82 120 Q100 128 118 120" stroke="#7fd8c3" stroke-width="3" fill="none"/>
+  <g class="armL"><line x1="78" y1="104" x2="66" y2="152" stroke="#f1c9a5" stroke-width="9" stroke-linecap="round"/></g>
+  <g class="armR"><line x1="122" y1="104" x2="136" y2="152" stroke="#f1c9a5" stroke-width="9" stroke-linecap="round"/><circle cx="136" cy="153" r="6" fill="#f1c9a5"/></g>
+  <rect x="94" y="84" width="12" height="14" fill="#f1c9a5"/>
+  <circle cx="100" cy="66" r="23" fill="#f1c9a5"/>
+  <path d="M76 66 Q76 38 100 40 Q124 38 124 66 Q116 50 100 52 Q84 50 76 66Z" fill="#2b1a17"/>
+  <g class="pony"><path d="M120 50 Q148 56 140 92 Q132 70 118 60Z" fill="#2b1a17"/></g>
+  <circle cx="91" cy="68" r="2.4" fill="#2b1a17"/><circle cx="109" cy="68" r="2.4" fill="#2b1a17"/>
+  <path d="M91 78 Q100 87 109 78" stroke="#12707f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="86" cy="76" r="3.5" fill="#f4a3a3" opacity=".6"/><circle cx="114" cy="76" r="3.5" fill="#f4a3a3" opacity=".6"/>
+  <g class="trophy">
+    <path d="M124 118 h24 v12 a12 12 0 0 1 -24 0z" fill="#c0c6cf" stroke="#6b7280" stroke-width="1.5"/>
+    <path d="M124 122 h-7 a7 7 0 0 0 8 10 M148 122 h7 a7 7 0 0 1 -8 10" stroke="#c0c6cf" stroke-width="3" fill="none"/>
+    <rect x="133" y="140" width="6" height="8" fill="#c0c6cf"/><rect x="127" y="148" width="18" height="6" rx="2" fill="#6b7280"/>
+    <text x="136" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#6b7280" font-family="Georgia">2</text>
+    <path class="shine" d="M129 120 l4 0 l-2 14z" fill="#fff" opacity=".6"/>
+  </g>
+</svg></div>
+    <span class="tag">2nd Prize</span>
+    <h4>Technical Quiz</h4>
+    <p>Took part in the technical quiz at the Samskruti events and secured second prize, showing strong technical knowledge and quick thinking.</p>
+  </div>
+</div>
+<div class="modal" id="ach2">
+  <a href="#achievements" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box wide ach">
+    <a href="#achievements" class="close" aria-label="Close">&times;</a>
+    <div class="stage"><i class="cf c1"></i><i class="cf c2"></i><i class="cf c3"></i><i class="cf c4"></i><i class="cf c5"></i><i class="cf c6"></i><i class="cf c7"></i><i class="cf c8"></i><i class="cf c9"></i><i class="cf c10"></i><i class="cf c11"></i><i class="cf c12"></i>
+<svg viewBox="0 0 200 230" class="girl" aria-hidden="true">
+  <g class="spark"><path d="M30 40l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#7fd8c3"/><path d="M170 70l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#7fd8c3"/><path d="M160 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/></g>
+  <rect x="88" y="190" width="9" height="32" rx="4" fill="#f1c9a5"/><rect x="104" y="190" width="9" height="32" rx="4" fill="#f1c9a5"/>
+  <rect x="84" y="220" width="16" height="7" rx="3" fill="#0b4f5c"/><rect x="101" y="220" width="16" height="7" rx="3" fill="#0b4f5c"/>
+  <path d="M78 100 Q100 90 122 100 L132 195 L68 195 Z" fill="#12707f"/>
+  <path d="M82 120 Q100 128 118 120" stroke="#7fd8c3" stroke-width="3" fill="none"/>
+  <g class="armL"><line x1="78" y1="104" x2="66" y2="152" stroke="#f1c9a5" stroke-width="9" stroke-linecap="round"/></g>
+  <g class="armR"><line x1="122" y1="104" x2="136" y2="152" stroke="#f1c9a5" stroke-width="9" stroke-linecap="round"/><circle cx="136" cy="153" r="6" fill="#f1c9a5"/></g>
+  <rect x="94" y="84" width="12" height="14" fill="#f1c9a5"/>
+  <circle cx="100" cy="66" r="23" fill="#f1c9a5"/>
+  <path d="M76 66 Q76 38 100 40 Q124 38 124 66 Q116 50 100 52 Q84 50 76 66Z" fill="#2b1a17"/>
+  <g class="pony"><path d="M120 50 Q148 56 140 92 Q132 70 118 60Z" fill="#2b1a17"/></g>
+  <circle cx="91" cy="68" r="2.4" fill="#2b1a17"/><circle cx="109" cy="68" r="2.4" fill="#2b1a17"/>
+  <path d="M91 78 Q100 87 109 78" stroke="#12707f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="86" cy="76" r="3.5" fill="#f4a3a3" opacity=".6"/><circle cx="114" cy="76" r="3.5" fill="#f4a3a3" opacity=".6"/>
+  <g class="trophy">
+    <path d="M124 118 h24 v12 a12 12 0 0 1 -24 0z" fill="#cd7f32" stroke="#7a4a17" stroke-width="1.5"/>
+    <path d="M124 122 h-7 a7 7 0 0 0 8 10 M148 122 h7 a7 7 0 0 1 -8 10" stroke="#cd7f32" stroke-width="3" fill="none"/>
+    <rect x="133" y="140" width="6" height="8" fill="#cd7f32"/><rect x="127" y="148" width="18" height="6" rx="2" fill="#7a4a17"/>
+    <text x="136" y="134" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4a17" font-family="Georgia">3</text>
+    <path class="shine" d="M129 120 l4 0 l-2 14z" fill="#fff" opacity=".6"/>
+  </g>
+</svg></div>
+    <span class="tag">3rd Prize</span>
+    <h4>Paper Presentation</h4>
+    <p>Presented a paper on "Impacts of AI on Society" at the Samskruti events and received third prize, showing research, communication and presentation skills.</p>
+  </div>
+</div>
+
+<div class="modal" id="resume-modal">
+  <a href="#home" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box resume">
+    <a href="#home" class="close x" aria-label="Close resume">&times;</a>
+    <h3>Resume</h3>
+    <iframe src="assets/resume.pdf" title="Resume of Sai Ruchitha"></iframe>
+    <a class="btn primary dl" href="assets/resume.pdf" download>Download PDF</a>
+  </div>
+</div>
+
+<div class="modal" id="contact-modal">
+  <a href="#home" class="modal-bg" aria-label="Close"></a>
+  <div class="modal-box">
+    <a href="#home" class="close" aria-label="Close">&times;</a>
+    <h3>Let's Connect</h3>
+    <p class="loc">Hyderabad, Telangana, India</p>
+    <a class="row" href="mailto:saikatta486@gmail.com"><span>Email</span>saikatta486@gmail.com</a>
+    <a class="row" href="tel:7842579416"><span>Phone</span>7842579416</a>
+    <a class="row" href="https://www.linkedin.com/in/sai-ruchitha-katta-b87baa2a7" target="_blank" rel="noopener"><span>LinkedIn</span>Sai Ruchitha Katta</a>
+    <a class="row" href="https://github.com/Katta1235" target="_blank" rel="noopener"><span>GitHub</span>Katta1235</a>
+  </div>
+</div>
+
+<section class="cta">
+  <h3>Let's Work Together</h3>
+  <p>Have an opportunity, an idea or a project in mind? I'd love to hear from you.</p>
+  <a class="btn primary" href="#contact-modal">Contact Me</a>
+</section>
+
+<footer>
+  <div class="socials">
+    <a href="https://www.linkedin.com/in/sai-ruchitha-katta-b87baa2a7" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+    <a href="https://github.com/Katta1235" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.7-5.5 6 .4.4.8 1.100.8 2.200v3.300c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg></a>
+  </div>&copy; 2026 Katta Sai Ruchitha</footer>
+</body>
+</html>
