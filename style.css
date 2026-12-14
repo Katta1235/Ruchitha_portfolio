@@ -112,7 +112,7 @@ a.card.award{text-decoration:none;color:inherit;cursor:pointer}
 .armR{transform-origin:122px 104px;animation:raise 1.2s .3s cubic-bezier(.3,1.4,.5,1) forwards}
 .trophy{animation:lift 1.2s .3s cubic-bezier(.3,1.4,.5,1) forwards}
 .armL{transform-origin:78px 104px;animation:wave 1.4s 1.5s ease-in-out infinite}
-.pony{transform-origin:120px 55px;animation:sway 1.2s 1.5s ease-in-out infinite}
+.pony{transform-origin:100px 40px;animation:sway 1.2s 1.5s ease-in-out infinite}
 .spark{animation:twinkle 1s ease-in-out infinite;transform-origin:100px 60px}
 .shine{animation:twinkle .9s 1.5s ease-in-out infinite}
 @keyframes raise{to{transform:rotate(-150deg)}}
